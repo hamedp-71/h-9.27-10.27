@@ -69,6 +69,23 @@ proxies:
     sni: tgju.org
     network: h2
 
+  - name: "⚡️وارپ-2⚡️"
+    type: masque
+    server: 162.159.198.40
+    port: 443
+    private-key: MHcCAQEEIAuvNOzgaf3KMy5fq4uzZTtbqQC6egTKIJ7Dj0F8yWvooAoGCCqGSM49AwEHoUQDQgAEmelnyVIoNOBLFluO4IjaxEj+UjhOn/hcbP4mVcv5szkf07edCjk1jrYLPbgz4xZUBZhePWv56eaR84QiDO3K+g==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:86a3:362d:910c:3f7e:d9e9
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
+    sni: grok.com
+    network: h2
+
   - name: Kansas City via Istanbul · Domain
     type: vless
     server: homestead-walloping.sports-streams.org
